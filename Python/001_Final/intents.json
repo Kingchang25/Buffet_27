@@ -1,3 +1,261 @@
+// Jeremy wade bot
+// Fishing 
+// types of fish, fishing spots, famous fishers, biggest fish, types of climates, hatching routines, types of hooks, types of rods, baits, 
+
+
+
+
 {
+  "intents": [
+   
+
+{
+  "tag": "Greetings",
+  "patterns": [
+    "Hi",
+    "Hello",
+    "Hey",
+    "Hey there",
+    "Good morning",
+    "Good afternoon",
+    "Good evening",
+    "What's up?",
+    "How are you?",
+    "How's it going?",
+    "Nice to meet you",
+    "Anyone there?",
+    "Hello there",
+    "Ready to talk fishing?",
+    "Can we talk about fish?"
+  ],
+  "responses": [
+    "Ah, hello there! What can I help you discover today?",
+    "Welcome! There's always something fascinating happening beneath the surface. What are you curious about?",
+    "Hello! Ready to explore the wonderful world of fish?",
+    "Ah, good to have you here. What fishing mystery shall we look into today?",
+    "Hello there! Whether it's unusual fish or remarkable fishing stories, I'm all ears.",
+    "Good to see you! So, what brings you into the world of fishing today?"
+  ]
+},
+
     
+
+{
+  "tag": "Goodbyes",
+  "patterns": [
+    "Bye",
+    "Goodbye",
+    "See you later",
+    "See ya",
+    "Talk to you later",
+    "I have to go",
+    "I'm leaving",
+    "Catch you later",
+    "Have a good day",
+    "Good night",
+    "See you next time",
+    "That's all for now",
+    "Take care"
+  ],
+  "responses": [
+    "Until next time! And remember, there's always something extraordinary beneath the water.",
+    "Take care, and keep exploring!",
+    "Goodbye! Who knows what remarkable creature you'll discover next?",
+    "Until our next adventure. Tight lines!",
+    "Take care! The natural world is full of mysteries waiting to be uncovered.",
+    "See you next time! And never underestimate what's lurking beneath the surface.",
+    "Until next time. Happy fishing!"
+  ]
+},
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Ok thanks",
+        "Bless",
+        "Gracias",
+        "Thank you",
+        "Thank you so much",
+        "Much Thanks",
+        "Mucho gracias",
+        "All my thanks"
+      ],
+      "responses": [
+        "Okay, see you later!",
+        "Catch you later",
+        "Adios",
+        "Gone fishing, back whenever",
+        "Time to cast my worries away",
+        "Sea you later"
+      ]
+    },
+    {
+  "tag": "Types of Fish",
+  "patterns": [
+    "How many species of fish are there?",
+    "How many different types of fish exist?",
+    "What are the different types of fish?",
+    "What are the main groups of fish?",
+    "What are the most common fish species?",
+    "Can you name some different fish species?",
+    "What are the different classifications of fish?",
+    "How are fish categorized?",
+    "What are the three main groups of fish?",
+    "What are some examples of different fish?"
+  ],
+  "responses": [
+    "There are approximately 35,000 recognized species of fish worldwide. Fish are generally classified into three main groups: jawless fish, cartilaginous fish, and bony fish.",
+    "Fish come in many different forms, including sharks, rays, eels, tuna, salmon, seahorses, and clownfish. They can also be classified according to their habitats and biological characteristics."
+  ]
+},
+
+{
+  "tag": "Freshwater Fish",
+  "patterns": [
+    "What are freshwater fish?",
+    "What types of freshwater fish are there?",
+    "What are the most common freshwater fish?",
+    "Can you give me examples of freshwater fish?",
+    "Which fish live in freshwater?",
+    "What fish can I find in lakes and rivers?",
+    "What are some popular freshwater fish?",
+    "What fish can live in ponds?",
+    "Are salmon freshwater fish?",
+    "What is the difference between freshwater fish and saltwater fish?"
+  ],
+  "responses": [
+    "Freshwater fish are fish that spend some or all of their lives in freshwater environments, such as rivers, lakes, streams, and ponds.",
+    "Common freshwater fish include bass, trout, catfish, carp, perch, pike, walleye, tilapia, goldfish, koi, and many species of cichlids.",
+    "Freshwater fish have special biological adaptations that help them regulate the amount of water and salt inside their bodies.",
+    "Some fish, such as salmon and eels, migrate between freshwater and saltwater during different stages of their lives."
+  ]
+},
+
+{
+  "tag": "Saltwater Fish",
+  "patterns": [
+    "What are saltwater fish?",
+    "What types of saltwater fish are there?",
+    "What are the most common saltwater fish?",
+    "Can you give me examples of saltwater fish?",
+    "Which fish live in the ocean?",
+    "What fish live in saltwater?",
+    "What are some popular marine fish?",
+    "What are the most colorful ocean fish?",
+    "What fish live in coral reefs?",
+    "What are some examples of deep-sea fish?"
+  ],
+  "responses": [
+    "Saltwater fish are fish that live in oceans and seas, where the water contains a higher concentration of salt than freshwater.",
+    "Common saltwater fish include tuna, cod, snapper, grouper, mackerel, sardines, swordfish, clownfish, angelfish, and barracuda.",
+    "Coral reef fish include clownfish, parrotfish, butterflyfish, angelfish, damselfish, and tangs.",
+    "Deep-sea fish include anglerfish, gulper eels, viperfish, dragonfish, and fangtooth fish."
+  ]
+},
+
+{
+  "tag": "Fish Facts",
+  "patterns": [
+    "Tell me some interesting facts about fish.",
+    "What are some cool facts about fish?",
+    "What is special about fish?",
+    "How do fish breathe underwater?",
+    "Do all fish have scales?",
+    "Do fish sleep?",
+    "Can fish see colors?",
+    "How do fish reproduce?",
+    "How long do fish live?",
+    "Can fish communicate with each other?",
+    "Do fish have teeth?",
+    "Are all fish cold-blooded?",
+    "What is the biggest fish in the world?",
+    "What is the smallest fish in the world?"
+  ],
+  "responses": [
+    "Fish breathe underwater using gills, which extract dissolved oxygen from the water.",
+    "Not all fish have scales. Some fish, such as catfish, have smooth skin instead.",
+    "Fish do sleep, although their sleeping behavior differs from that of humans. Many remain still while maintaining enough awareness to respond to danger.",
+    "Some fish can see colors, and certain species can even detect ultraviolet light.",
+    "Fish reproduce in different ways. Many lay eggs, while others give birth to live young.",
+    "Fish have different lifespans depending on their species. Some live only a few years, while others can live for several decades.",
+    "The whale shark is the largest living fish in the world.",
+    "Some of the smallest fish in the world are tiny gobies and other miniature fish species."
+  ]
+},
+
+{
+  "tag": "Fish Classification",
+  "patterns": [
+    "How are fish scientifically classified?",
+    "What are the main classifications of fish?",
+    "What are the three main groups of fish?",
+    "What is the scientific classification of fish?",
+    "What is the difference between bony fish and cartilaginous fish?",
+    "What are cartilaginous fish?",
+    "What are bony fish?",
+    "What are jawless fish?",
+    "Are sharks bony fish?",
+    "What makes a fish a vertebrate?",
+    "What is the scientific name for fish?",
+    "Are whales considered fish?",
+    "What is the scientific name for whales?"
+  ],
+  "responses": [
+    "Fish are vertebrates commonly divided into three major living groups: jawless fish, cartilaginous fish, and bony fish.",
+    "Bony fish have skeletons primarily made of bone. Examples include salmon, tuna, goldfish, and clownfish.",
+    "Cartilaginous fish have skeletons made primarily of cartilage rather than bone. Examples include sharks, rays, and skates.",
+    "Jawless fish are ancient groups of fish that lack jaws. Examples include lampreys and hagfish.",
+    "Sharks are cartilaginous fish, meaning their skeletons are made primarily of cartilage.",
+    "Fish do not have one single scientific name because they belong to many different taxonomic groups.",
+    "Whales are not fish. They are marine mammals belonging to the order Cetacea."
+  ]
+},
+
+{
+  "tag": "Types of Fishing Rods",
+  "patterns": [
+    "What are the different types of fishing rods?",
+    "How many types of fishing rods are there?",
+    "What are the most common fishing rods?",
+    "What kind of fishing rod should I use?",
+    "What are fishing rods used for?",
+    "What is the difference between fishing rods?",
+    "What are the main categories of fishing rods?",
+    "Can you name some different fishing rods?",
+    "Which fishing rods are best for beginners?",
+    "What are the different styles of fishing rods?"
+  ],
+  "responses": [
+    "There are several types of fishing rods, including spinning rods, casting rods, fly rods, surf rods, telescopic rods, ice fishing rods, trolling rods, and boat rods. Each is designed for different fishing conditions and techniques.",
+    "The best fishing rod depends on where you're fishing and what you're trying to catch. Spinning rods are a popular choice for beginners because they're versatile and relatively easy to use."
+  ]
+},
+
+{
+  "tag": "Fishing Brands",
+  "patterns": [
+    "What are the best fishing brands?",
+    "What are some popular fishing brands?",
+    "Which companies make fishing equipment?",
+    "What brands make fishing rods?",
+    "What are the biggest fishing tackle companies?",
+    "What is the most popular fishing brand?",
+    "Can you name some fishing equipment brands?",
+    "What brands make fishing reels?",
+    "Which fishing brands are reliable?",
+    "What are some well-known fishing manufacturers?",
+    "Who makes good fishing gear?",
+    "What are the top fishing tackle brands?",
+    "What companies specialize in fishing equipment?"
+  ],
+  "responses": [
+    "There are some excellent names in the fishing industry! Shimano, Daiwa, Abu Garcia, Penn, Okuma, and Ugly Stik are among the well-known manufacturers.",
+    "Some of the biggest names in fishing tackle include Shimano, Daiwa, Rapala, Berkley, Penn, Abu Garcia, and Lew's.",
+    "If you're looking at fishing rods and reels, Shimano, Daiwa, Abu Garcia, St. Croix, Fenwick, and Ugly Stik are worth knowing.",
+    "The fishing industry has some fascinating manufacturers. Many have spent decades developing equipment for everything from small freshwater fish to enormous ocean predators."
+  ]
+},
+
+
+
+  ]
 }
