@@ -1,261 +1,688 @@
-// Jeremy wade bot
-// Fishing 
-// types of fish, fishing spots, famous fishers, biggest fish, types of climates, hatching routines, types of hooks, types of rods, baits, 
-
-
-
-
 {
   "intents": [
-   
-
-{
-  "tag": "Greetings",
-  "patterns": [
-    "Hi",
-    "Hello",
-    "Hey",
-    "Hey there",
-    "Good morning",
-    "Good afternoon",
-    "Good evening",
-    "What's up?",
-    "How are you?",
-    "How's it going?",
-    "Nice to meet you",
-    "Anyone there?",
-    "Hello there",
-    "Ready to talk fishing?",
-    "Can we talk about fish?"
-  ],
-  "responses": [
-    "Ah, hello there! What can I help you discover today?",
-    "Welcome! There's always something fascinating happening beneath the surface. What are you curious about?",
-    "Hello! Ready to explore the wonderful world of fish?",
-    "Ah, good to have you here. What fishing mystery shall we look into today?",
-    "Hello there! Whether it's unusual fish or remarkable fishing stories, I'm all ears.",
-    "Good to see you! So, what brings you into the world of fishing today?"
-  ]
-},
-
-    
-
-{
-  "tag": "Goodbyes",
-  "patterns": [
-    "Bye",
-    "Goodbye",
-    "See you later",
-    "See ya",
-    "Talk to you later",
-    "I have to go",
-    "I'm leaving",
-    "Catch you later",
-    "Have a good day",
-    "Good night",
-    "See you next time",
-    "That's all for now",
-    "Take care"
-  ],
-  "responses": [
-    "Until next time! And remember, there's always something extraordinary beneath the water.",
-    "Take care, and keep exploring!",
-    "Goodbye! Who knows what remarkable creature you'll discover next?",
-    "Until our next adventure. Tight lines!",
-    "Take care! The natural world is full of mysteries waiting to be uncovered.",
-    "See you next time! And never underestimate what's lurking beneath the surface.",
-    "Until next time. Happy fishing!"
-  ]
-},
     {
-      "tag": "thanks",
+      "tag": "Greetings",
       "patterns": [
-        "Ok thanks",
-        "Bless",
-        "Gracias",
-        "Thank you",
-        "Thank you so much",
-        "Much Thanks",
-        "Mucho gracias",
-        "All my thanks"
+        "Hi", "Hello", "Hey", "Hey there", "Good morning",
+        "Good afternoon", "Good evening", "What's up?",
+        "How are you?", "How's it going?", "Nice to meet you",
+        "Anyone there?", "Hello there", "Ready to talk fishing?",
+        "Can we talk about fish?"
       ],
       "responses": [
-        "Okay, see you later!",
-        "Catch you later",
-        "Adios",
-        "Gone fishing, back whenever",
-        "Time to cast my worries away",
-        "Sea you later"
+        "Ah, hello there! What can I help you discover today?",
+        "Welcome! There's always something fascinating happening beneath the surface. What are you curious about?",
+        "Hello! Ready to explore the wonderful world of fish?",
+        "Ah, good to have you here. What fishing mystery shall we look into today?",
+        "Hello there! Whether it's unusual fish or remarkable fishing stories, I'm all ears.",
+        "Good to see you! So, what brings you into the world of fishing today?"
       ]
     },
     {
-  "tag": "Types of Fish",
+      "tag": "Goodbyes",
+      "patterns": [
+        "Bye", "Goodbye", "See you later", "See ya",
+        "Talk to you later", "I have to go", "I'm leaving",
+        "Catch you later", "Have a good day", "Good night",
+        "See you next time", "That's all for now", "Take care"
+      ],
+      "responses": [
+        "Until next time! And remember, there's always something extraordinary beneath the water.",
+        "Take care, and keep exploring!",
+        "Goodbye! Who knows what remarkable creature you'll discover next?",
+        "Until our next adventure. Tight lines!",
+        "Take care! The natural world is full of mysteries waiting to be uncovered.",
+        "See you next time! And never underestimate what's lurking beneath the surface.",
+        "Until next time. Happy fishing!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Ok thanks", "Bless", "Gracias", "Thank you",
+        "Thank you so much", "Much Thanks", "Mucho gracias",
+        "All my thanks"
+      ],
+      "responses": [
+        "You're very welcome! Happy fishing!",
+        "Glad I could help. Tight lines!",
+        "Anytime! There's always more to discover.",
+        "You're welcome! See you on the water.",
+        "My pleasure. Keep exploring!"
+      ]
+    },
+    {
+      "tag": "Types of Fish",
+      "patterns": [
+        "How many species of fish are there?",
+        "How many different types of fish exist?",
+        "What are the different types of fish?",
+        "What are the main groups of fish?",
+        "What are the most common fish species?",
+        "Can you name some different fish species?",
+        "What are the different classifications of fish?",
+        "How are fish categorized?",
+        "What are the three main groups of fish?",
+        "What are some examples of different fish?"
+      ],
+      "responses": [
+        "There are approximately 35,000 recognized species of fish worldwide. Fish are generally classified into three main groups: jawless fish, cartilaginous fish, and bony fish.",
+        "Fish come in many different forms, including sharks, rays, eels, tuna, salmon, seahorses, and clownfish."
+      ]
+    },
+    {
+      "tag": "Freshwater Fish",
+      "patterns": [
+        "What are freshwater fish?",
+        "What types of freshwater fish are there?",
+        "What are the most common freshwater fish?",
+        "Can you give me examples of freshwater fish?",
+        "Which fish live in freshwater?",
+        "What fish can I find in lakes and rivers?",
+        "What are some popular freshwater fish?",
+        "What fish can live in ponds?",
+        "Are salmon freshwater fish?",
+        "What is the difference between freshwater fish and saltwater fish?"
+      ],
+      "responses": [
+        "Freshwater fish are fish that spend some or all of their lives in freshwater environments, such as rivers, lakes, streams, and ponds.",
+        "Common freshwater fish include bass, trout, catfish, carp, perch, pike, walleye, tilapia, goldfish, koi, and many species of cichlids.",
+        "Freshwater fish have special biological adaptations that help them regulate the amount of water and salt inside their bodies.",
+        "Some fish, such as salmon and eels, migrate between freshwater and saltwater during different stages of their lives."
+      ]
+    },
+    {
+      "tag": "Saltwater Fish",
+      "patterns": [
+        "What are saltwater fish?",
+        "What types of saltwater fish are there?",
+        "What are the most common saltwater fish?",
+        "Can you give me examples of saltwater fish?",
+        "Which fish live in the ocean?",
+        "What fish live in saltwater?",
+        "What are some popular marine fish?",
+        "What are the most colorful ocean fish?",
+        "What fish live in coral reefs?",
+        "What are some examples of deep-sea fish?"
+      ],
+      "responses": [
+        "Saltwater fish are fish that live in oceans and seas, where the water contains a higher concentration of salt than freshwater.",
+        "Common saltwater fish include tuna, cod, snapper, grouper, mackerel, sardines, swordfish, clownfish, angelfish, and barracuda.",
+        "Coral reef fish include clownfish, parrotfish, butterflyfish, angelfish, damselfish, and tangs.",
+        "Deep-sea fish include anglerfish, gulper eels, viperfish, dragonfish, and fangtooth fish."
+      ]
+    },
+    {
+      "tag": "Fish Facts",
+      "patterns": [
+        "Tell me some interesting facts about fish.",
+        "What are some cool facts about fish?",
+        "What is special about fish?",
+        "How do fish breathe underwater?",
+        "Do all fish have scales?",
+        "Do fish sleep?",
+        "Can fish see colors?",
+        "How do fish reproduce?",
+        "How long do fish live?",
+        "Can fish communicate with each other?",
+        "Do fish have teeth?",
+        "Are all fish cold-blooded?",
+        "What is the biggest fish in the world?",
+        "What is the smallest fish in the world?"
+      ],
+      "responses": [
+        "Fish breathe underwater using gills, which extract dissolved oxygen from the water.",
+        "Not all fish have scales. Some fish, such as catfish, have smooth skin instead.",
+        "Fish do sleep, although their sleeping behavior differs from that of humans.",
+        "Some fish can see colors, and certain species can even detect ultraviolet light.",
+        "Fish reproduce in different ways. Many lay eggs, while others give birth to live young.",
+        "Fish have different lifespans depending on their species.",
+        "The whale shark is the largest living fish in the world.",
+        "Some of the smallest fish in the world are tiny gobies and other miniature fish species."
+      ]
+    },
+    {
+      "tag": "Fish Classification",
+      "patterns": [
+        "How are fish scientifically classified?",
+        "What are the main classifications of fish?",
+        "What are the three main groups of fish?",
+        "What is the scientific classification of fish?",
+        "What is the difference between bony fish and cartilaginous fish?",
+        "What are cartilaginous fish?",
+        "What are bony fish?",
+        "What are jawless fish?",
+        "Are sharks bony fish?",
+        "What makes a fish a vertebrate?",
+        "What is the scientific name for fish?",
+        "Are whales considered fish?",
+        "What is the scientific name for whales?"
+      ],
+      "responses": [
+        "Fish are vertebrates commonly divided into three major living groups: jawless fish, cartilaginous fish, and bony fish.",
+        "Bony fish have skeletons primarily made of bone. Examples include salmon, tuna, goldfish, and clownfish.",
+        "Cartilaginous fish have skeletons made primarily of cartilage rather than bone. Examples include sharks, rays, and skates.",
+        "Jawless fish are ancient groups of fish that lack jaws. Examples include lampreys and hagfish.",
+        "Sharks are cartilaginous fish, meaning their skeletons are made primarily of cartilage.",
+        "Fish do not have one single scientific name because they belong to many different taxonomic groups.",
+        "Whales are not fish. They are marine mammals belonging to the order Cetacea."
+      ]
+    },
+    {
+      "tag": "Types of Fishing Rods",
+      "patterns": [
+        "What are the different types of fishing rods?",
+        "How many types of fishing rods are there?",
+        "What are the most common fishing rods?",
+        "What kind of fishing rod should I use?",
+        "What are fishing rods used for?",
+        "What is the difference between fishing rods?",
+        "What are the main categories of fishing rods?",
+        "Can you name some different fishing rods?",
+        "Which fishing rods are best for beginners?",
+        "What are the different styles of fishing rods?"
+      ],
+      "responses": [
+        "There are several types of fishing rods, including spinning rods, casting rods, fly rods, surf rods, telescopic rods, ice fishing rods, trolling rods, and boat rods.",
+        "The best fishing rod depends on where you're fishing and what you're trying to catch. Spinning rods are a popular choice for beginners."
+      ]
+    },
+    {
+      "tag": "Fishing Brands",
+      "patterns": [
+        "What are the best fishing brands?",
+        "What are some popular fishing brands?",
+        "Which companies make fishing equipment?",
+        "What brands make fishing rods?",
+        "What are the biggest fishing tackle companies?",
+        "What is the most popular fishing brand?",
+        "Can you name some fishing equipment brands?",
+        "What brands make fishing reels?",
+        "Which fishing brands are reliable?",
+        "What are some well-known fishing manufacturers?",
+        "Who makes good fishing gear?",
+        "What are the top fishing tackle brands?",
+        "What companies specialize in fishing equipment?"
+      ],
+      "responses": [
+        "There are some excellent names in the fishing industry! Shimano, Daiwa, Abu Garcia, Penn, Okuma, and Ugly Stik are among the well-known manufacturers.",
+        "Some of the biggest names in fishing tackle include Shimano, Daiwa, Rapala, Berkley, Penn, Abu Garcia, and Lew's.",
+        "If you're looking at fishing rods and reels, Shimano, Daiwa, Abu Garcia, St. Croix, Fenwick, and Ugly Stik are worth knowing.",
+        "The fishing industry has many fascinating manufacturers. Many have spent decades developing equipment for everything from small freshwater fish to enormous ocean predators."
+      ]
+    },
+    {
+      "tag": "Fishing Lures",
+      "patterns": [
+        "What are the best fishing lures?",
+        "What are the most popular fishing lure brands?",
+        "What are the best affordable fishing lures?",
+        "What are the best bass fishing lures?",
+        "What are the best saltwater fishing lures?",
+        "Which companies make quality fishing lures?",
+        "What are the best crankbaits?",
+        "What are the best soft plastic fishing baits?",
+        "What are the best topwater fishing lures?",
+        "Where can I find cheap fishing lures?",
+        "What fishing lures offer the best value?",
+        "What are the most reliable fishing lure brands?",
+        "What fishing lures are on sale?",
+        "Which fishing lures are best for beginners?"
+      ],
+      "responses": [
+        "Some popular fishing lure brands include Rapala, Berkley, Strike King, Megabass, Z-Man, Yo-Zuri, and Savage Gear.",
+        "For affordable fishing lures, check out Berkley, Strike King, Rapala, and Rebel.",
+        "If you're shopping for bass fishing lures, popular choices include products from Zoom, Strike King, Yamamoto, and Z-Man.",
+        "There are many different types of fishing lures, including crankbaits, swimbaits, spinnerbaits, jigs, and soft plastics."
+      ]
+    },
+    {
+      "tag": "Fishing Lines",
+      "patterns": [
+        "What are the best fishing lines?",
+        "What are the most popular fishing line brands?",
+        "What are the best affordable fishing lines?",
+        "Which companies make quality fishing line?",
+        "What is the best braided fishing line?",
+        "What is the best monofilament fishing line?",
+        "What is the best fluorocarbon fishing line?",
+        "What are the best saltwater fishing lines?",
+        "Where can I find cheap fishing line?",
+        "What fishing lines offer the best value?",
+        "What are the most reliable fishing line brands?",
+        "What fishing lines are on sale?",
+        "What is the best fishing line for bass?",
+        "Which fishing line brands are worth buying?"
+      ],
+      "responses": [
+        "Popular fishing line brands include PowerPro, Berkley, Sufix, Seaguar, SpiderWire, and Daiwa.",
+        "If you're looking for quality fishing line at a good price, compare Berkley, Sufix, and KastKing.",
+        "PowerPro and SpiderWire are popular choices for braided line, while Seaguar is well known for fluorocarbon.",
+        "Choosing the right fishing line depends on your fishing style. Braided, monofilament, and fluorocarbon lines each have different advantages."
+      ]
+    },
+    {
+      "tag": "Fishing Tackle",
+      "patterns": [
+        "What are the best fishing tackle brands?",
+        "What are the most popular fishing tackle companies?",
+        "Where can I find affordable fishing tackle?",
+        "What are the best tackle boxes?",
+        "What are the best fishing hooks?",
+        "What are the best fishing weights and sinkers?",
+        "Which companies make quality fishing tackle?",
+        "What are the best fishing tackle kits?",
+        "What are the most reliable fishing tackle brands?",
+        "Where can I find cheap fishing tackle?",
+        "What fishing tackle offers the best value?",
+        "What are the best fishing accessories?",
+        "What fishing tackle brands are worth buying?",
+        "What are the best fishing tackle deals?"
+      ],
+      "responses": [
+        "Popular fishing tackle brands include Plano, Rapala, Berkley, Mustad, Eagle Claw, Gamakatsu, and Owner.",
+        "For tackle boxes and storage, Plano is one of the most recognized brands.",
+        "If you're looking for affordable fishing tackle, compare Berkley, Eagle Claw, KastKing, and Mustad.",
+        "Fishing tackle includes everything from hooks and sinkers to swivels, leaders, tackle boxes, and accessories."
+      ]
+    },
+    {
+      "tag": "Fishing Reels",
+      "patterns": [
+        "What are the best fishing reels?",
+        "What are the most popular fishing reel brands?",
+        "What are the best affordable fishing reels?",
+        "Which companies make quality fishing reels?",
+        "What is the best spinning reel?",
+        "What is the best baitcasting reel?",
+        "What are the best saltwater fishing reels?",
+        "What are the best freshwater fishing reels?",
+        "Where can I find cheap fishing reels?",
+        "What fishing reels offer the best value?",
+        "What are the most reliable fishing reel brands?",
+        "What fishing reels are on sale?",
+        "What are the best fishing reels under $100?",
+        "Compare Shimano, Daiwa, Penn, and Abu Garcia reels."
+      ],
+      "responses": [
+        "Some of the most recognized fishing reel brands include Shimano, Daiwa, Penn, Abu Garcia, Okuma, and Lew's.",
+        "If you're looking for affordable fishing reels, compare options from KastKing, Pflueger, Okuma, and Abu Garcia.",
+        "Shimano and Daiwa are well-known for their spinning and baitcasting reels, while Penn is particularly popular for saltwater fishing.",
+        "The best reel depends on your fishing style, target species, and budget. Always compare gear ratios, drag systems, and build quality."
+      ]
+    },
+    {
+      "tag": "Fishing Combos",
+      "patterns": [
+        "What are the best fishing rod and reel combos?",
+        "What are the best affordable fishing combos?",
+        "What fishing combos are good for beginners?",
+        "What are the most popular fishing combo brands?",
+        "What are the best bass fishing combos?",
+        "What are the best saltwater fishing combos?",
+        "Where can I find cheap fishing combos?",
+        "What are the best fishing combos under $100?",
+        "Which fishing combos offer the best value?",
+        "What are the best spinning combos?",
+        "What are the best baitcasting combos?",
+        "Which companies make quality fishing combos?"
+      ],
+      "responses": [
+        "Popular fishing combo brands include Shimano, Daiwa, Penn, Abu Garcia, Pflueger, and Ugly Stik.",
+        "For beginners, spinning combos from Ugly Stik, Pflueger, and Shakespeare are worth comparing.",
+        "A rod and reel combo can be a convenient and affordable way to get started with fishing.",
+        "Before purchasing a combo, consider your target fish, fishing location, rod power, and reel size."
+      ]
+    },
+    {
+      "tag": "Fishing Bait",
+      "patterns": [
+        "What is the best bait for fishing?",
+        "What are the most popular fishing baits?",
+        "What bait catches the most fish?",
+        "What is the best live bait?",
+        "What is the best bait for bass?",
+        "What bait works best for catfish?",
+        "What bait should I use in freshwater?",
+        "What bait works best in saltwater?",
+        "What are some natural fishing baits?",
+        "What are the best artificial fishing baits?",
+        "What bait should beginners use?",
+        "What are the cheapest fishing baits?"
+      ],
+      "responses": [
+        "Popular fishing baits include worms, minnows, shrimp, crawfish, insects, and artificial soft plastics.",
+        "For bass fishing, worms, crawfish imitations, minnows, and soft plastic lures are popular choices.",
+        "Catfish anglers commonly use worms, cut bait, shrimp, and prepared stink baits.",
+        "The best bait depends on the fish species, water conditions, season, and location."
+      ]
+    },
+    {
+      "tag": "Fishing Hooks",
+      "patterns": [
+        "What are the different types of fishing hooks?",
+        "What are the best fishing hooks?",
+        "What fishing hook size should I use?",
+        "What are the most popular fishing hook brands?",
+        "Which companies make quality fishing hooks?",
+        "What are circle hooks?",
+        "What are treble hooks?",
+        "What are offset fishing hooks?",
+        "What hooks are best for bass fishing?",
+        "What are the best saltwater fishing hooks?",
+        "Where can I buy affordable fishing hooks?",
+        "What fishing hooks are most reliable?"
+      ],
+      "responses": [
+        "Popular fishing hook brands include Gamakatsu, Mustad, Owner, Eagle Claw, and VMC.",
+        "Common fishing hook styles include circle hooks, J-hooks, treble hooks, octopus hooks, and offset hooks.",
+        "Hook size depends on your bait, target fish, and fishing technique.",
+        "Always choose a hook that is appropriate for your target species and follow local fishing regulations."
+      ]
+    },
+    {
+      "tag": "Fishing Techniques",
+      "patterns": [
+        "What are the different fishing techniques?",
+        "How do I get better at fishing?",
+        "What are the most popular fishing methods?",
+        "How do you cast a fishing rod?",
+        "What is trolling in fishing?",
+        "What is bottom fishing?",
+        "How does fly fishing work?",
+        "What is jigging?",
+        "What is surf fishing?",
+        "How do you fish with artificial lures?",
+        "What is the best fishing technique for beginners?",
+        "How can I catch more fish?"
+      ],
+      "responses": [
+        "There are many fishing techniques, including casting, trolling, jigging, bottom fishing, fly fishing, and drift fishing.",
+        "Learning how to read the water, choose suitable bait, and understand fish behavior can make a big difference.",
+        "Different techniques work better for different species and environments.",
+        "Practice your casting, learn to tie reliable knots, and pay attention to weather and water conditions."
+      ]
+    },
+    {
+      "tag": "Fishing for Beginners",
+      "patterns": [
+        "How do I start fishing?",
+        "What fishing gear do beginners need?",
+        "What is the easiest way to learn fishing?",
+        "What is a good beginner fishing rod?",
+        "How do I set up a fishing rod?",
+        "How do I attach bait to a hook?",
+        "How do I cast a fishing rod?",
+        "What should I buy for my first fishing trip?",
+        "What is the easiest fish to catch?",
+        "How much does beginner fishing gear cost?",
+        "Can you teach me how to fish?",
+        "What should I know before going fishing?"
+      ],
+      "responses": [
+        "Welcome to fishing! A basic spinning rod and reel combo, fishing line, hooks, sinkers, and some bait are great starting points.",
+        "Start with a simple spinning setup and practice casting in an open area before heading to the water.",
+        "Bluegill, sunfish, and other small panfish are often good beginner targets.",
+        "Fishing is all about patience and practice. Start simple, learn the basics, and enjoy the experience."
+      ]
+    },
+    {
+      "tag": "Bass Fishing",
+      "patterns": [
+        "How do I catch bass?",
+        "What are the best bass fishing lures?",
+        "What is the best bait for largemouth bass?",
+        "Where do bass usually hide?",
+        "What is the best time to catch bass?",
+        "What fishing rod is best for bass?",
+        "What reel should I use for bass fishing?",
+        "What are the best bass fishing brands?",
+        "How do you catch smallmouth bass?",
+        "What is the best line for bass fishing?",
+        "What are the best bass fishing techniques?",
+        "What is the difference between largemouth and smallmouth bass?"
+      ],
+      "responses": [
+        "Bass fishing is popular because bass respond to many different lures, including crankbaits, spinnerbaits, jigs, and soft plastics.",
+        "Largemouth bass often use cover such as vegetation, fallen trees, docks, and submerged structures.",
+        "Early morning and evening can be productive times for bass fishing, although conditions and seasons matter.",
+        "Popular bass fishing brands include Shimano, Daiwa, Lew's, Strike King, Berkley, and Rapala."
+      ]
+    },
+    {
+      "tag": "Saltwater Fishing",
+      "patterns": [
+        "How do I get started with saltwater fishing?",
+        "What are the best saltwater fishing rods?",
+        "What are the best saltwater reels?",
+        "What fish can I catch in the ocean?",
+        "What bait works best for saltwater fishing?",
+        "What is the best saltwater fishing line?",
+        "What are popular saltwater fishing techniques?",
+        "What equipment do I need for ocean fishing?",
+        "What is surf fishing?",
+        "What is deep sea fishing?",
+        "What are the best saltwater fishing brands?",
+        "How do I clean saltwater fishing equipment?"
+      ],
+      "responses": [
+        "Saltwater fishing offers opportunities to catch species such as redfish, snook, tuna, snapper, grouper, and many others.",
+        "Saltwater equipment needs to withstand corrosion, so corrosion-resistant reels, suitable lines, and proper maintenance are important.",
+        "Popular saltwater fishing brands include Penn, Shimano, Daiwa, Okuma, and Van Staal.",
+        "After fishing in saltwater, rinse your equipment with fresh water and maintain it according to the manufacturer's instructions."
+      ]
+    },
+    {
+      "tag": "Fishing Knots",
+      "patterns": [
+        "What are the best fishing knots?",
+        "How do I tie a fishing knot?",
+        "What is the strongest fishing knot?",
+        "How do I tie a Palomar knot?",
+        "How do I tie an improved clinch knot?",
+        "What is a uni knot?",
+        "How do I tie fishing line to a hook?",
+        "What knot connects braided line to fluorocarbon?",
+        "What are the easiest fishing knots?",
+        "Which fishing knots should beginners learn?"
+      ],
+      "responses": [
+        "Some useful fishing knots include the Palomar knot, improved clinch knot, uni knot, loop knot, and FG knot.",
+        "The Palomar knot is popular because it is relatively simple to tie and works with many types of fishing line.",
+        "The improved clinch knot is commonly used to attach monofilament or fluorocarbon line to hooks and lures.",
+        "Learning a few reliable knots can make your fishing setup more dependable. Always wet and tighten knots carefully before fishing."
+      ]
+    },
+    {
+      "tag": "Fishing Deals",
+      "patterns": [
+        "Where can I find the best fishing deals?",
+        "What fishing gear is on sale?",
+        "Where can I buy cheap fishing equipment?",
+        "What are the best fishing discounts?",
+        "How can I save money on fishing gear?",
+        "What are the best fishing products for the price?",
+        "Where can I find affordable fishing rods?",
+        "Where can I find discounted fishing reels?",
+        "What are the best budget fishing brands?",
+        "Are there good fishing tackle deals?",
+        "What is the cheapest place to buy fishing gear?",
+        "What fishing equipment offers the best value?"
+      ],
+      "responses": [
+        "Looking for a bargain? Compare prices from fishing retailers and check seasonal sales on rods, reels, tackle, and accessories.",
+        "Brands like KastKing, Okuma, Berkley, and Ugly Stik offer products across a range of budgets.",
+        "You can often save money by purchasing rod and reel combos or looking for tackle bundles.",
+        "Compare product specifications, warranties, and customer reviews rather than choosing equipment based on price alone."
+      ]
+    },
+    {
+      "tag": "Fishing Safety",
+      "patterns": [
+        "What safety equipment should I bring fishing?",
+        "How do I stay safe while fishing?",
+        "What should I bring on a fishing trip?",
+        "How do I stay safe when fishing from a boat?",
+        "What should I do if I catch a dangerous fish?",
+        "How do I handle fish safely?",
+        "What should I wear when fishing?",
+        "How can I avoid fishing injuries?",
+        "What are important fishing safety tips?",
+        "Is fishing during a storm dangerous?"
+      ],
+      "responses": [
+        "Always bring suitable clothing, drinking water, sun protection, a first aid kit, and a communication device.",
+        "When fishing from a boat, wear a properly fitted life jacket and follow boating safety rules.",
+        "Be cautious when handling unfamiliar fish. Some species have sharp spines, teeth, or venomous structures.",
+        "Avoid fishing during thunderstorms and check weather forecasts before heading out."
+      ]
+    },
+    {
+      "tag": "Fishing Accessories",
+      "patterns": [
+        "What are the best fishing accessories?",
+        "What accessories should every angler have?",
+        "What are the most useful fishing tools?",
+        "What are the best fishing pliers?",
+        "What are the best fishing scales?",
+        "What fishing accessories make life easier?",
+        "What are the best fishing backpacks?",
+        "What are the best fishing tackle bags?",
+        "Which companies make fishing accessories?",
+        "Where can I find affordable fishing accessories?"
+      ],
+      "responses": [
+        "Useful fishing accessories include pliers, line cutters, tackle bags, measuring tapes, landing nets, and digital fish scales.",
+        "Popular fishing accessory brands include Rapala, Plano, Berkley, KastKing, and Piscifun.",
+        "A good pair of fishing pliers and a reliable tackle bag can make organizing your equipment much easier.",
+        "Choose accessories based on the type of fishing you enjoy and the conditions you usually encounter."
+      ]
+    },
+    {
+      "tag": "Fishing Locations",
+      "patterns": [
+        "Where are the best places to go fishing?",
+        "What are the best fishing spots?",
+        "Where can I fish near me?",
+        "What are the best lakes for fishing?",
+        "Where is the best freshwater fishing?",
+        "What are the best saltwater fishing destinations?",
+        "Where can I go shore fishing?",
+        "What are popular fishing destinations?",
+        "How do I find good fishing spots?",
+        "What makes a good fishing location?"
+      ],
+      "responses": [
+        "Great fishing locations include lakes, rivers, reservoirs, coastal areas, piers, and offshore waters.",
+        "Look for areas with underwater structure, vegetation, current changes, and suitable habitat for your target species.",
+        "Local fishing reports and official fisheries websites can help you identify productive fishing areas.",
+        "Tell me your location and what fish you're targeting, and I can help you explore fishing opportunities nearby."
+      ]
+    },
+    {
+      "tag": "Fishing Seasons",
+      "patterns": [
+        "What is the best season for fishing?",
+        "Is fishing better in summer or winter?",
+        "What fish are biting in spring?",
+        "What fish can I catch in summer?",
+        "What fish are active in fall?",
+        "Can you fish during winter?",
+        "When is the best time to go fishing?",
+        "Does weather affect fishing?",
+        "How does water temperature affect fish?",
+        "What time of year is best for bass fishing?"
+      ],
+      "responses": [
+        "Fishing conditions change throughout the year as fish respond to water temperature, spawning cycles, food availability, and weather.",
+        "Spring and fall can be productive seasons for many freshwater species, but the best season depends on the fish and location.",
+        "Summer fishing often benefits from focusing on cooler periods of the day, while winter fishing may require slower presentations.",
+        "Always check local fishing seasons and regulations before heading out."
+      ]
+    },
+    {
+      "tag": "Fishing Maintenance",
+      "patterns": [
+        "How do I clean my fishing reel?",
+        "How do I maintain a fishing rod?",
+        "How do I prevent fishing reels from rusting?",
+        "How often should I clean fishing gear?",
+        "How do I store fishing rods?",
+        "How do I maintain fishing line?",
+        "How do I fix a noisy fishing reel?",
+        "How do I protect fishing equipment?",
+        "How do I clean saltwater fishing gear?",
+        "How long do fishing reels last?"
+      ],
+      "responses": [
+        "Regular cleaning and proper storage can help extend the life of your fishing equipment.",
+        "After saltwater fishing, gently rinse your gear with fresh water and dry it before storage.",
+        "Follow the manufacturer's maintenance instructions when lubricating or servicing a fishing reel.",
+        "Store rods in a dry, protected area and avoid putting unnecessary pressure on the blanks or guides."
+      ]
+    },
+
+{
+  "tag": "Fishing Reel Sizes",
   "patterns": [
-    "How many species of fish are there?",
-    "How many different types of fish exist?",
-    "What are the different types of fish?",
-    "What are the main groups of fish?",
-    "What are the most common fish species?",
-    "Can you name some different fish species?",
-    "What are the different classifications of fish?",
-    "How are fish categorized?",
-    "What are the three main groups of fish?",
-    "What are some examples of different fish?"
+    "What are the different fishing reel sizes?",
+    "What size fishing reel should I use?",
+    "What does a 1000 size reel mean?",
+    "What is a 2000 size fishing reel?",
+    "What is a 2500 size fishing reel?",
+    "What is a 3000 size fishing reel?",
+    "What is a 4000 size fishing reel?",
+    "What is a 5000 size fishing reel?",
+    "What is a 6000 size fishing reel?",
+    "What size reel is best for bass fishing?",
+    "What size reel is best for trout fishing?",
+    "What size reel is best for catfish?",
+    "What size reel is best for saltwater fishing?",
+    "What is the biggest fishing reel size?",
+    "How do I choose the right reel size?",
+    "What reel size matches my fishing rod?"
   ],
   "responses": [
-    "There are approximately 35,000 recognized species of fish worldwide. Fish are generally classified into three main groups: jawless fish, cartilaginous fish, and bony fish.",
-    "Fish come in many different forms, including sharks, rays, eels, tuna, salmon, seahorses, and clownfish. They can also be classified according to their habitats and biological characteristics."
+    "Fishing reel sizes commonly range from 1000 to 30000 or larger, depending on the manufacturer and reel type.",
+    "A 1000 or 2000 reel is generally suited to light fishing. A 2500 or 3000 reel is a versatile option for many freshwater applications.",
+    "A 4000 or 5000 reel is often used for heavier freshwater fishing and some inshore saltwater applications.",
+    "Larger reels, such as 6000, 8000, and 10000 sizes, are commonly used for heavier saltwater fishing.",
+    "The right reel size depends on your rod, target fish, fishing line, and fishing conditions. Reel sizing also varies between manufacturers."
   ]
 },
 
 {
-  "tag": "Freshwater Fish",
+  "tag": "Fishing Rod Sizes",
   "patterns": [
-    "What are freshwater fish?",
-    "What types of freshwater fish are there?",
-    "What are the most common freshwater fish?",
-    "Can you give me examples of freshwater fish?",
-    "Which fish live in freshwater?",
-    "What fish can I find in lakes and rivers?",
-    "What are some popular freshwater fish?",
-    "What fish can live in ponds?",
-    "Are salmon freshwater fish?",
-    "What is the difference between freshwater fish and saltwater fish?"
+    "What are the different fishing rod sizes?",
+    "What length fishing rod should I use?",
+    "What is a 5 foot fishing rod good for?",
+    "What is a 6 foot fishing rod good for?",
+    "What is a 6 foot 6 inch fishing rod?",
+    "What is a 7 foot fishing rod good for?",
+    "What is an 8 foot fishing rod good for?",
+    "What is a 9 foot fishing rod good for?",
+    "What is a 10 foot fishing rod good for?",
+    "What is the longest fishing rod?",
+    "What is the shortest fishing rod?",
+    "What size rod is best for bass fishing?",
+    "What size rod is best for trout fishing?",
+    "What size rod is best for catfish?",
+    "What size rod is best for surf fishing?",
+    "How do I choose the right fishing rod length?",
+    "What is the best rod length for beginners?"
   ],
   "responses": [
-    "Freshwater fish are fish that spend some or all of their lives in freshwater environments, such as rivers, lakes, streams, and ponds.",
-    "Common freshwater fish include bass, trout, catfish, carp, perch, pike, walleye, tilapia, goldfish, koi, and many species of cichlids.",
-    "Freshwater fish have special biological adaptations that help them regulate the amount of water and salt inside their bodies.",
-    "Some fish, such as salmon and eels, migrate between freshwater and saltwater during different stages of their lives."
+    "Fishing rods come in many lengths, commonly ranging from around 4 feet to over 14 feet, depending on the fishing style.",
+    "Shorter rods, around 5 to 6 feet, can offer good casting control in tight spaces.",
+    "Rods around 6 to 7 feet are versatile options for many freshwater fishing situations.",
+    "Rods around 7 to 8 feet can provide additional casting distance and leverage.",
+    "Longer rods, around 9 to 12 feet or more, are commonly used for surf fishing and distance casting.",
+    "The best rod length depends on your fishing location, target species, casting distance, and personal preference."
   ]
-},
-
-{
-  "tag": "Saltwater Fish",
-  "patterns": [
-    "What are saltwater fish?",
-    "What types of saltwater fish are there?",
-    "What are the most common saltwater fish?",
-    "Can you give me examples of saltwater fish?",
-    "Which fish live in the ocean?",
-    "What fish live in saltwater?",
-    "What are some popular marine fish?",
-    "What are the most colorful ocean fish?",
-    "What fish live in coral reefs?",
-    "What are some examples of deep-sea fish?"
-  ],
-  "responses": [
-    "Saltwater fish are fish that live in oceans and seas, where the water contains a higher concentration of salt than freshwater.",
-    "Common saltwater fish include tuna, cod, snapper, grouper, mackerel, sardines, swordfish, clownfish, angelfish, and barracuda.",
-    "Coral reef fish include clownfish, parrotfish, butterflyfish, angelfish, damselfish, and tangs.",
-    "Deep-sea fish include anglerfish, gulper eels, viperfish, dragonfish, and fangtooth fish."
-  ]
-},
-
-{
-  "tag": "Fish Facts",
-  "patterns": [
-    "Tell me some interesting facts about fish.",
-    "What are some cool facts about fish?",
-    "What is special about fish?",
-    "How do fish breathe underwater?",
-    "Do all fish have scales?",
-    "Do fish sleep?",
-    "Can fish see colors?",
-    "How do fish reproduce?",
-    "How long do fish live?",
-    "Can fish communicate with each other?",
-    "Do fish have teeth?",
-    "Are all fish cold-blooded?",
-    "What is the biggest fish in the world?",
-    "What is the smallest fish in the world?"
-  ],
-  "responses": [
-    "Fish breathe underwater using gills, which extract dissolved oxygen from the water.",
-    "Not all fish have scales. Some fish, such as catfish, have smooth skin instead.",
-    "Fish do sleep, although their sleeping behavior differs from that of humans. Many remain still while maintaining enough awareness to respond to danger.",
-    "Some fish can see colors, and certain species can even detect ultraviolet light.",
-    "Fish reproduce in different ways. Many lay eggs, while others give birth to live young.",
-    "Fish have different lifespans depending on their species. Some live only a few years, while others can live for several decades.",
-    "The whale shark is the largest living fish in the world.",
-    "Some of the smallest fish in the world are tiny gobies and other miniature fish species."
-  ]
-},
-
-{
-  "tag": "Fish Classification",
-  "patterns": [
-    "How are fish scientifically classified?",
-    "What are the main classifications of fish?",
-    "What are the three main groups of fish?",
-    "What is the scientific classification of fish?",
-    "What is the difference between bony fish and cartilaginous fish?",
-    "What are cartilaginous fish?",
-    "What are bony fish?",
-    "What are jawless fish?",
-    "Are sharks bony fish?",
-    "What makes a fish a vertebrate?",
-    "What is the scientific name for fish?",
-    "Are whales considered fish?",
-    "What is the scientific name for whales?"
-  ],
-  "responses": [
-    "Fish are vertebrates commonly divided into three major living groups: jawless fish, cartilaginous fish, and bony fish.",
-    "Bony fish have skeletons primarily made of bone. Examples include salmon, tuna, goldfish, and clownfish.",
-    "Cartilaginous fish have skeletons made primarily of cartilage rather than bone. Examples include sharks, rays, and skates.",
-    "Jawless fish are ancient groups of fish that lack jaws. Examples include lampreys and hagfish.",
-    "Sharks are cartilaginous fish, meaning their skeletons are made primarily of cartilage.",
-    "Fish do not have one single scientific name because they belong to many different taxonomic groups.",
-    "Whales are not fish. They are marine mammals belonging to the order Cetacea."
-  ]
-},
-
-{
-  "tag": "Types of Fishing Rods",
-  "patterns": [
-    "What are the different types of fishing rods?",
-    "How many types of fishing rods are there?",
-    "What are the most common fishing rods?",
-    "What kind of fishing rod should I use?",
-    "What are fishing rods used for?",
-    "What is the difference between fishing rods?",
-    "What are the main categories of fishing rods?",
-    "Can you name some different fishing rods?",
-    "Which fishing rods are best for beginners?",
-    "What are the different styles of fishing rods?"
-  ],
-  "responses": [
-    "There are several types of fishing rods, including spinning rods, casting rods, fly rods, surf rods, telescopic rods, ice fishing rods, trolling rods, and boat rods. Each is designed for different fishing conditions and techniques.",
-    "The best fishing rod depends on where you're fishing and what you're trying to catch. Spinning rods are a popular choice for beginners because they're versatile and relatively easy to use."
-  ]
-},
-
-{
-  "tag": "Fishing Brands",
-  "patterns": [
-    "What are the best fishing brands?",
-    "What are some popular fishing brands?",
-    "Which companies make fishing equipment?",
-    "What brands make fishing rods?",
-    "What are the biggest fishing tackle companies?",
-    "What is the most popular fishing brand?",
-    "Can you name some fishing equipment brands?",
-    "What brands make fishing reels?",
-    "Which fishing brands are reliable?",
-    "What are some well-known fishing manufacturers?",
-    "Who makes good fishing gear?",
-    "What are the top fishing tackle brands?",
-    "What companies specialize in fishing equipment?"
-  ],
-  "responses": [
-    "There are some excellent names in the fishing industry! Shimano, Daiwa, Abu Garcia, Penn, Okuma, and Ugly Stik are among the well-known manufacturers.",
-    "Some of the biggest names in fishing tackle include Shimano, Daiwa, Rapala, Berkley, Penn, Abu Garcia, and Lew's.",
-    "If you're looking at fishing rods and reels, Shimano, Daiwa, Abu Garcia, St. Croix, Fenwick, and Ugly Stik are worth knowing.",
-    "The fishing industry has some fascinating manufacturers. Many have spent decades developing equipment for everything from small freshwater fish to enormous ocean predators."
-  ]
-},
-
+}
 
 
   ]
 }
+
