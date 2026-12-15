@@ -7,7 +7,7 @@
         "Good afternoon", "Good evening", "What's up?",
         "How are you?", "How's it going?", "Nice to meet you",
         "Anyone there?", "Hello there", "Ready to talk fishing?",
-        "Can we talk about fish?"
+        "Can we talk about fish?","Wsg"
       ],
       "responses": [
         "Ah, hello there! What can I help you discover today?",
@@ -17,6 +17,11 @@
         "Hello there! Whether it's unusual fish or remarkable fishing stories, I'm all ears.",
         "Good to see you! So, what brings you into the world of fishing today?"
       ]
+    },
+    {
+      "tag": "feelings",
+      "patterns":["How are you?","Feeling good?","Are you okay?","Hows your day been?","How are we feeling?","Hows chatting been?","Whats happening?","Whats up"],
+      "responses":["Feeling good","Nothing much, just been fishing", "Its been good,you?","Thats good"]
     },
     {
       "tag": "Goodbyes",
@@ -541,7 +546,7 @@
       "tag": "Fishing Accessories",
       "patterns": [
         "What are the best fishing accessories?",
-        "What accessories should every angler have?",
+        "What accessories should every fisher have?",
         "What are the most useful fishing tools?",
         "What are the best fishing pliers?",
         "What are the best fishing scales?",
@@ -680,9 +685,12 @@
     "Longer rods, around 9 to 12 feet or more, are commonly used for surf fishing and distance casting.",
     "The best rod length depends on your fishing location, target species, casting distance, and personal preference."
   ]
+},
+{
+"tag":"help",
+"patterns":["can you help me","What do i say","Im not getting it","Help","help please", "i dont get it", "can you give me a hand", "Im stuck,","i need assistance","assitance please","can you lend me a hand"],
+"responses":["What can I help you with?","Some questions to get started include(what rod size/whats the most common saltwater fish/ how many types of fish are there","What can i help you with?","whats a good way to start"]
 }
-
-
   ]
 }
 
